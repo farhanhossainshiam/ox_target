@@ -1,0 +1,21 @@
+:root {
+  --text-main: #ffffff;
+  --text-dim: #9ca3af;
+  --accent: #2de0a5;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  font-family: 'Outfit', sans-serif;
+  user-select: none;
+  background-color: transparent;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
